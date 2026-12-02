@@ -3,63 +3,155 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="How Distinction handles your account, coin balance, purchases, trial usage and study progress." />
+  <meta name="theme-color" content="#f7f3ec" />
   <title>Privacy Policy — Distinction</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
-      color: #1e293b;
-      background-color: #f8fafc;
-      line-height: 1.7;
-      margin: 0;
-      padding: 0;
-    }
-    .container {
-      max-width: 760px;
-      margin: 3rem auto;
-      background: #fff;
-      padding: 2.5rem 2rem;
-      border-radius: 16px;
-      border: 1px solid #e2e8f0;
-    }
-    h1 { color: #0a1633; margin-bottom: 0.25rem; }
-    .updated { color: #64748b; font-size: 0.9rem; margin-bottom: 2rem; }
-    h2 { color: #0a1633; font-size: 1.2rem; margin-top: 1.75rem; margin-bottom: 0.5rem; }
-    p, li { color: #334155; font-size: 0.98rem; }
-    ul { padding-left: 1.25rem; }
-    a { color: #1d4ed8; }
-    .back { display: inline-block; margin-top: 2rem; text-decoration: none; font-weight: 600; }
-  </style>
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Privacy Policy — Distinction" />
+  <meta property="og:description" content="What Distinction stores on your device, what it stores on its servers, and what Apple handles." />
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="assets/site.css?v=20261202" />
 </head>
 <body>
-  <div class="container">
-    <h1>Privacy Policy</h1>
-    <div class="updated">Effective Date: November 28, 2026</div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <p><strong>Distinction</strong> ("we", "our", or "the App") respects your privacy. This Privacy Policy explains how information is handled when you use the Distinction iOS and iPadOS application.</p>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="" width="38" height="38" />
+        <span>Distinction</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#screens">Screenshots</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="nav-cta" href="index.html#support">Support</a>
+      </div>
+    </nav>
+  </header>
 
-    <h2>1. Information We Collect</h2>
-    <p>Distinction is designed with privacy first. We do <strong>not</strong> require you to create an account, and we do <strong>not</strong> collect, harvest, or sell your personal data, name, email address, or location.</p>
-    <ul>
-      <li><strong>Study &amp; Progress Data:</strong> Your practice scores, generated exam history, and app preferences are stored locally on your device (and optionally synced via your personal Apple iCloud account if enabled). We cannot access this data.</li>
-      <li><strong>Diagnostics:</strong> If you opt in through your iOS device settings, Apple may provide anonymized crash logs and performance metrics to help us improve app stability.</li>
-    </ul>
+  <main id="main" class="privacy-page">
+    <div class="container">
+      <article class="privacy-card">
+        <p class="eyebrow">Legal</p>
+        <h1>Privacy Policy</h1>
+        <p class="privacy-updated">Effective date: 2 December 2026 · Applies to Distinction for iPhone</p>
 
-    <h2>2. In-App Purchases &amp; Subscriptions</h2>
-    <p>Subscriptions and In-App Purchases are processed securely by Apple through the App Store (StoreKit). We do not receive or store your credit card details, billing address, or Apple ID payment information. We only receive an anonymized cryptographic receipt from Apple verifying your active subscription tier.</p>
+        <p>Distinction is a Grade 5 music-theory study app. This policy explains exactly what is stored on your device, what is stored on our servers, and what Apple handles on our behalf. We collect the minimum needed to run your account, your coin balance and your free trial — nothing else.</p>
 
-    <h2>3. Third-Party Tracking &amp; Advertising</h2>
-    <p>Distinction contains <strong>no third-party advertising SDKs</strong> and does not track you across other apps or websites.</p>
+        <div class="privacy-toc">
+          <strong>On this page</strong>
+          <ol>
+            <li><a href="#account">Your account</a></li>
+            <li><a href="#stored">What we store</a></li>
+            <li><a href="#device">What stays on your device</a></li>
+            <li><a href="#purchases">Purchases and subscriptions</a></li>
+            <li><a href="#trial">Free trial and device checks</a></li>
+            <li><a href="#sharing">Sharing and processors</a></li>
+            <li><a href="#retention">Retention and deletion</a></li>
+            <li><a href="#children">Children</a></li>
+            <li><a href="#rights">Your rights</a></li>
+            <li><a href="#security">Security</a></li>
+            <li><a href="#changes">Changes</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </div>
 
-    <h2>4. Children’s Privacy</h2>
-    <p>Because Distinction does not collect personal information from any user, it is safe for students of all ages preparing for music theory examinations.</p>
+        <h2 id="account">1. Your account</h2>
+        <p>An account is required. You create it with <strong>Sign in with Apple</strong>. Apple gives the app a stable, app-specific user identifier so we can recognise your account on any device. We never receive your Apple ID password.</p>
+        <p>If you choose to share your name or email address with the app during Apple’s sign-in sheet, we store those values only to display your account in Settings. You can use Apple’s “Hide My Email” option; the app works the same way.</p>
 
-    <h2>5. Data Deletion</h2>
-    <p>Because your study progress is stored locally on your device, you can permanently delete all app data at any time by deleting the Distinction app from your device.</p>
+        <h2 id="stored">2. What we store on our servers</h2>
+        <p>Account data is stored in <strong>Supabase</strong>, a hosted database and authentication provider. We store:</p>
+        <ul>
+          <li><strong>Account identifier</strong> — the app-specific identifier from Sign in with Apple, plus your name and email only if you chose to share them.</li>
+          <li><strong>Coin wallet</strong> — your current coin balance and a ledger of every coin credit and debit, so the balance can always be audited.</li>
+          <li><strong>Purchase records</strong> — the App Store transaction identifier, product identifier and verification result for coin packs and Member subscriptions. We do not store card numbers or billing details.</li>
+          <li><strong>Trial usage</strong> — how many free section runs you have used and whether the free paper has been used.</li>
+          <li><strong>Technical logs</strong> — short-lived server logs used to diagnose failed purchases or authentication. These contain no study content.</li>
+        </ul>
+        <p>We do <strong>not</strong> store your practice answers, scores, exam history or revision queue on our servers.</p>
 
-    <h2>6. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:suenloksan@gmail.com">suenloksan@gmail.com</a></p>
+        <h2 id="device">3. What stays on your device</h2>
+        <p>The following is stored locally in the app’s own container and is not uploaded:</p>
+        <ul>
+          <li>Practice and exam progress, including scores and per-section results.</li>
+          <li>Your revision queue and question scheduling.</li>
+          <li>App preferences such as language, paper language and display options.</li>
+          <li>A secure session token in the iOS Keychain, so you stay signed in.</li>
+        </ul>
+        <p>Deleting the app removes this local data. Your account, coin balance and trial usage remain on the server until you delete your account.</p>
 
-    <a href="index.html" class="back">&larr; Back to Distinction Home</a>
-  </div>
+        <h2 id="purchases">4. Purchases and subscriptions</h2>
+        <p>Coin packs and Member subscriptions are sold through the App Store. <strong>Apple processes the payment</strong> and we never see your payment method or billing address.</p>
+        <p>After a purchase, the app sends Apple’s signed transaction to our server, which verifies it directly with the App Store Server API before crediting coins. This prevents tampered or duplicated purchases. For subscriptions, the same verification confirms an active membership when monthly coins are granted; we do not maintain a separate subscription profile.</p>
+        <p>Subscriptions renew automatically through your Apple ID unless cancelled at least 24 hours before the renewal date. You can manage or cancel them in <em>Settings → Apple ID → Subscriptions</em> on your device. Deleting the app or your Distinction account does not cancel an App Store subscription.</p>
+
+        <h2 id="trial">5. Free trial and device checks</h2>
+        <p>The free trial is two single-section practice runs and one full paper. Trial usage is tracked against your account.</p>
+        <p>To stop the same device from repeatedly creating new accounts for extra free trials, the app also uses Apple’s <strong>DeviceCheck</strong> framework. The app requests a short-lived device token from Apple; our server uses it to read and set two status bits that Apple stores for the device. These bits record only “a section trial was used” and “a paper trial was used”. They contain no personal data, no advertising identifier and cannot be read by other apps. On the Simulator, DeviceCheck is unavailable and only the account-level limit applies.</p>
+
+        <h2 id="sharing">6. Sharing and processors</h2>
+        <p>We do not sell your data and we do not share it for advertising. We use a small number of processors that act only on our instructions:</p>
+        <ul>
+          <li><strong>Apple</strong> — Sign in with Apple, App Store payments, StoreKit transaction verification and DeviceCheck.</li>
+          <li><strong>Supabase</strong> — hosted Postgres database, authentication and Edge Functions. Data is encrypted in transit and access is restricted by row-level security.</li>
+          <li><strong>GitHub Pages</strong> — hosts this public website. It receives standard web request logs, not app account data.</li>
+        </ul>
+        <p>We may disclose data if required by law or to protect the rights and safety of users, but we will only disclose the minimum necessary.</p>
+
+        <h2 id="retention">7. Retention and deletion</h2>
+        <p>Account data is kept while your account exists. You can delete your account at any time in the app: <em>Settings → Account → Delete account</em>. Deletion removes your profile, coin balance, ledger entries, purchase verification records and trial usage from our database.</p>
+        <p>Purchase records that Apple requires for accounting or fraud prevention may be retained by Apple under Apple’s own policies. Server logs are automatically removed on a short rolling basis.</p>
+        <p>If you cannot access the app, email us and we will delete the account for you after verifying ownership.</p>
+
+        <h2 id="children">8. Children</h2>
+        <p>Distinction is rated 4+ and is designed for students preparing for Grade 5 music theory. There are no ads, no third-party analytics and no user-generated content. An account is created through Sign in with Apple, which is subject to Apple’s family and age settings. We do not knowingly collect more information from a child than the account data described above.</p>
+
+        <h2 id="rights">9. Your rights</h2>
+        <p>Depending on where you live, you may have the right to access, correct, export or delete your personal data, or to object to certain processing. Because almost all account data is visible in the app and deletable from Settings, most requests can be completed without contacting us. For anything else, email <a href="mailto:suenloksan@gmail.com">suenloksan@gmail.com</a> and we will respond within 30 days.</p>
+
+        <h2 id="security">10. Security</h2>
+        <p>All network traffic uses HTTPS. Sign-in sessions are held in the iOS Keychain. Server access is protected by signed Apple identity tokens, row-level security and short-lived server credentials. No system is perfectly secure, but we keep the stored data deliberately small so that a breach would expose as little as possible.</p>
+
+        <h2 id="changes">11. Changes to this policy</h2>
+        <p>If we change how the app handles data, we will update this page and change the effective date above. Material changes will also be noted in the app’s release notes before they take effect.</p>
+
+        <h2 id="contact">12. Contact</h2>
+        <p>Questions about this policy or your data:</p>
+        <p><a href="mailto:suenloksan@gmail.com">suenloksan@gmail.com</a></p>
+
+        <hr style="border:0;border-top:1px solid var(--line);margin:2.5rem 0" />
+
+        <h2 lang="zh-Hant">繁體中文摘要</h2>
+        <div lang="zh-Hant">
+          <p>Distinction 需要以「Sign in with Apple」建立帳戶。我們在伺服器（Supabase）只儲存：Apple 提供的帳戶識別碼、你選擇分享的姓名或電郵、金幣餘額與交易紀錄、App Store 購買驗證紀錄，以及免費試用使用量。練習分數、考試紀錄與重溫隊列只保存在你的裝置上。</p>
+          <p>付款由 Apple 處理，我們不會接觸你的付款資料。為防止同一裝置重複領取免費試用，程式會使用 Apple DeviceCheck 在裝置上記錄兩個狀態位，不含任何個人資料或廣告識別碼。</p>
+          <p>你可隨時在「設定 → 帳戶 → 刪除帳戶」刪除帳戶及相關伺服器資料。刪除帳戶不會自動取消 App Store 訂閱，訂閱需在 Apple ID 設定中管理。查詢請電郵 <a href="mailto:suenloksan@gmail.com">suenloksan@gmail.com</a>。</p>
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Distinction</a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> Distinction. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="index.html#support">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js?v=20261202"></script>
 </body>
 </html>

@@ -3,149 +3,368 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Distinction — ABRSM Grade 5 Music Theory Revision</title>
-  <style>
-    :root {
-      --navy: #0a1633;
-      --royal: #132859;
-      --gold: #d4af37;
-      --gold-light: #f3e5ab;
-      --text: #1e293b;
-      --muted: #64748b;
-      --bg: #f8fafc;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
-      color: var(--text);
-      background-color: var(--bg);
-      line-height: 1.6;
-    }
-    header {
-      background: radial-gradient(circle at top, var(--royal), var(--navy));
-      color: #fff;
-      text-align: center;
-      padding: 5rem 1.5rem 4rem;
-      border-bottom: 3px solid var(--gold);
-    }
-    .badge {
-      display: inline-block;
-      padding: 0.35rem 0.9rem;
-      border: 1px solid var(--gold);
-      border-radius: 999px;
-      color: var(--gold-light);
-      font-size: 0.85rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-bottom: 1.2rem;
-    }
-    h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 1rem;
-    }
-    header p {
-      max-width: 600px;
-      margin: 0 auto 2rem;
-      font-size: 1.15rem;
-      color: #cbd5e1;
-    }
-    .cta-btn {
-      display: inline-block;
-      background: var(--gold);
-      color: var(--navy);
-      font-weight: 700;
-      text-decoration: none;
-      padding: 0.85rem 2rem;
-      border-radius: 12px;
-      transition: opacity 0.2s;
-    }
-    .cta-btn:hover { opacity: 0.9; }
-    main {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 4rem 1.5rem;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
-      margin-bottom: 4rem;
-    }
-    .card {
-      background: #fff;
-      padding: 1.75rem;
-      border-radius: 16px;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 4px 12px rgba(10, 22, 51, 0.04);
-    }
-    .card h3 {
-      color: var(--navy);
-      margin-bottom: 0.6rem;
-      font-size: 1.2rem;
-    }
-    .card p { color: var(--muted); font-size: 0.95rem; }
-    .support-box {
-      background: #fff;
-      border: 1px solid #e2e8f0;
-      border-radius: 16px;
-      padding: 2rem;
-      text-align: center;
-    }
-    .support-box h2 { color: var(--navy); margin-bottom: 0.5rem; }
-    .support-box a { color: #1d4ed8; font-weight: 600; text-decoration: none; }
-    footer {
-      text-align: center;
-      padding: 2rem 1.5rem;
-      color: var(--muted);
-      font-size: 0.9rem;
-      border-top: 1px solid #e2e8f0;
-    }
-    footer a { color: var(--navy); text-decoration: none; margin: 0 0.75rem; }
-  </style>
+  <meta name="description" content="Distinction is a focused Grade 5 music-theory practice app for iPhone: topic practice, full mock papers, explained answers, printable papers and free revision." />
+  <meta name="theme-color" content="#f7f3ec" />
+  <title>Distinction — Grade 5 Music Theory, made clear</title>
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Distinction — Grade 5 Music Theory, made clear" />
+  <meta property="og:description" content="Practise by topic, sit a full mock paper, print it for marking, and revise exactly what you missed." />
+  <meta property="og:url" content="https://theo012210.github.io/distinction/" />
+  <meta property="og:image" content="https://theo012210.github.io/distinction/assets/home.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="assets/site.css?v=20261202" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <div class="badge">iOS &amp; iPadOS • Built with SwiftUI</div>
-    <h1>Distinction</h1>
-    <p>Master ABRSM Grade 5 Music Theory with dynamically generated mock exam papers, targeted syllabus drills, and instant worked explanations.</p>
-    <a href="#support" class="cta-btn">Available Soon on the App Store</a>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top">
+        <img src="assets/icon.png" alt="" width="38" height="38" />
+        <span>Distinction</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#screens">Screenshots</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#support">Support</a>
+      </div>
+    </nav>
   </header>
 
-  <main>
-    <div class="grid">
-      <div class="card">
-        <h3>Unlimited Mock Papers</h3>
-        <p>Generate realistic, randomized Grade 5 theory papers aligned with the ABRSM online exam format—complete with timers and instant scoring.</p>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Grade 5 · Music theory</p>
+          <h1>Music theory,<br /><em>made clear.</em></h1>
+          <p class="lede">Practise by topic, sit a full mock paper, print it for marking, and revise exactly what you missed — all in one focused iPhone app.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#screens">See the app</a>
+            <a class="button ghost" href="#pricing">View pricing</a>
+          </div>
+          <ul class="hero-meta">
+            <li>iPhone</li>
+            <li>English &amp; 繁體中文</li>
+            <li>Free to start</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone phone-hero">
+            <img src="assets/home.webp" alt="" width="1320" height="2868" />
+          </div>
+          <div class="float-card float-score">
+            <strong><span class="pill-dot"></span>2 / 5 correct</strong>
+            Marked by section
+          </div>
+          <div class="float-card float-revision">
+            <strong>1 due</strong>
+            Revision remembers
+          </div>
+          <div class="float-card float-pdf">
+            <strong>PDF ready</strong>
+            Print or share
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <h3>Targeted Practice Modes</h3>
-        <p>Drill specific syllabus areas including rhythm, pitch, keys and scales, intervals, chords, terms and signs, and music in context.</p>
-      </div>
-      <div class="card">
-        <h3>Built for Musicians</h3>
-        <p>Crisp musical notation rendering, clean distraction-free interface, and structured progress tracking designed for students and teachers.</p>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container trust-inner">
+        <strong>Built for focused Grade 5 practice.</strong>
+        <div class="trust-tags" aria-label="App highlights">
+          <span>Original questions</span>
+          <span>Instant explanations</span>
+          <span>Printable A4 papers</span>
+          <span>Free revision</span>
+        </div>
       </div>
     </div>
 
-    <section id="support" class="support-box">
-      <h2>App Support &amp; Feedback</h2>
-      <p>Have a question about a theory question, subscription, or bug report? Reach out directly:</p>
-      <p style="margin-top: 0.75rem;">
-        Email: <a href="mailto:suenloksan@gmail.com">suenloksan@gmail.com</a>
-      </p>
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Everything in one place</p>
+          <h2>A complete study loop,<br />not just a question bank.</h2>
+          <p>Distinction follows the way students actually prepare: learn a topic, test it under exam conditions, then return to the mistakes that matter.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg></div>
+            <h3>Practise by topic</h3>
+            <p>Rhythm, pitch, keys and scales, intervals, chords, terms and instruments. Fresh questions every attempt, with immediate feedback.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h4M10 12h5M10 16h5"/></svg></div>
+            <h3>Full 65-mark papers</h3>
+            <p>Build a complete six-section mock paper. Nothing is marked until you submit, then review your score by section.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v12H8l-4 4z"/><path d="m8 11 2 2 5-5"/></svg></div>
+            <h3>Every answer explained</h3>
+            <p>Clear written explanations turn a wrong answer into a teachable moment — not just a score.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8V4h10v4"/><rect x="5" y="8" width="14" height="8" rx="2"/><path d="M7 16v4h10v-4M9 12h6"/></svg></div>
+            <h3>Print or share a paper</h3>
+            <p>Generate a print-ready A4 PDF with an optional answer key — ideal for teachers, parents and offline marking.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg></div>
+            <h3>Revision that adapts</h3>
+            <p>Wrong answers return automatically. Each correct answer pushes a question further out, and it leaves after three in a row.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9S14.5 18.3 12 21c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></div>
+            <h3>English and 繁體中文</h3>
+            <p>Study in English or Traditional Chinese. Printable papers can use either language independently of the app interface.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section screens-section" id="screens">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">A closer look</p>
+          <h2>Calm, clear, and built for the exam.</h2>
+          <p>No clutter, no gamified noise. Just the question, the notation, and the feedback you need to improve.</p>
+        </div>
+
+        <div class="screens-grid">
+          <figure class="screen-card reveal">
+            <button class="shot-button" type="button" data-full="assets/home.webp" aria-label="Enlarge home screen">
+              <div class="phone"><img src="assets/home.webp" alt="Distinction home screen with practice, exam, revision and paper modes" width="1320" height="2868" loading="lazy" /></div>
+            </button>
+            <figcaption><strong>Your study hub</strong>Practice, exam, revision and printable papers in one place.</figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <button class="shot-button" type="button" data-full="assets/practice.webp" aria-label="Enlarge explained practice screen">
+              <div class="phone"><img src="assets/practice.webp" alt="A practice question with marked answer choices and a written explanation" width="1320" height="2868" loading="lazy" /></div>
+            </button>
+            <figcaption><strong>Feedback that teaches</strong>See what went wrong and why, immediately.</figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <button class="shot-button" type="button" data-full="assets/results.webp" aria-label="Enlarge results screen">
+              <div class="phone"><img src="assets/results.webp" alt="Results screen showing a score breakdown by section" width="1320" height="2868" loading="lazy" /></div>
+            </button>
+            <figcaption><strong>Marks by section</strong>See exactly where the marks were won and lost.</figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <button class="shot-button" type="button" data-full="assets/paper.webp" aria-label="Enlarge printable paper screen">
+              <div class="phone"><img src="assets/paper.webp" alt="Printable paper setup with sections, marks and paper language" width="1320" height="2868" loading="lazy" /></div>
+            </button>
+            <figcaption><strong>Paper, ready to print</strong>Choose sections and generate an A4 PDF.</figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <button class="shot-button" type="button" data-full="assets/revision.webp" aria-label="Enlarge revision screen">
+              <div class="phone"><img src="assets/revision.webp" alt="Revision screen listing questions that are due to be answered again" width="1320" height="2868" loading="lazy" /></div>
+            </button>
+            <figcaption><strong>A queue that remembers</strong>Missed questions return until they stick.</figcaption>
+          </figure>
+
+          <figure class="screen-card reveal">
+            <button class="shot-button" type="button" data-full="assets/home-zh.webp" aria-label="Enlarge Traditional Chinese home screen">
+              <div class="phone"><img src="assets/home-zh.webp" alt="The same home screen in Traditional Chinese" width="1320" height="2868" loading="lazy" /></div>
+            </button>
+            <figcaption><strong>繁體中文 interface</strong>Switch language in Settings — the whole app follows.</figcaption>
+          </figure>
+        </div>
+
+        <p class="language-note"><strong>Also inside:</strong> printable papers in either language, an optional answer key, and explained answers on every question.</p>
+      </div>
+    </section>
+
+    <section class="section loop-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Practise. Sit the paper.<br />Revise what you miss.</h2>
+        </div>
+        <div class="loop-grid">
+          <article class="loop-card reveal">
+            <div class="loop-number">01</div>
+            <h3>Build confidence by topic</h3>
+            <p>Pick one section or several. Questions are generated fresh and marked instantly, with explanations on every answer.</p>
+          </article>
+          <article class="loop-card reveal">
+            <div class="loop-number">02</div>
+            <h3>Sit a full mock</h3>
+            <p>Choose all six sections for a complete 65-mark paper. Submit once, then review your score and answers section by section.</p>
+          </article>
+          <article class="loop-card reveal">
+            <div class="loop-number">03</div>
+            <h3>Return to the gaps</h3>
+            <p>Mistakes move into Revision automatically. Keep answering until the queue clears and the topic is genuinely secure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Simple, fair pricing</p>
+          <h2>Start free. Pay only for what you use.</h2>
+          <p>No feature lock, no forced subscription. Try the app with a free trial, then choose coin packs or an optional Member plan.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Free trial</h3>
+            <p class="price">HK$0</p>
+            <ul>
+              <li>2 single-section runs</li>
+              <li>Up to 10 questions each</li>
+              <li>1 full 65-mark paper</li>
+              <li>Explanations included</li>
+              <li>Revision always free</li>
+            </ul>
+          </article>
+
+          <article class="price-card featured reveal">
+            <h3>Coin packs</h3>
+            <p class="price">from HK$45</p>
+            <ul>
+              <li>1 coin per question</li>
+              <li>30 coins per paper</li>
+              <li>+10 coins for explanations</li>
+              <li>Coins are saved to your account</li>
+            </ul>
+            <table class="pack-table">
+              <caption>Coin packs</caption>
+              <tbody>
+                <tr><td>30 coins</td><td>HK$45</td></tr>
+                <tr><td>120 coins</td><td>HK$168</td></tr>
+                <tr><td>360 coins</td><td>HK$468</td></tr>
+                <tr><td>900 coins</td><td>HK$1,080</td></tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="price-card reveal">
+            <h3>Member</h3>
+            <p class="price">HK$58<span> / month</span></p>
+            <ul>
+              <li>30 coins every month</li>
+              <li>10% more coins on packs</li>
+              <li>Annual HK$580 — saves HK$116</li>
+              <li>Cancel any time</li>
+              <li>No feature lock</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="fineprint">Prices shown in Hong Kong dollars. App Store pricing may vary by storefront and tax. Coins are consumable and non-refundable except where required by law. Membership renews automatically unless cancelled at least 24 hours before renewal.</p>
+      </div>
+    </section>
+
+    <section class="section language-section">
+      <div class="container language-grid">
+        <div class="language-copy reveal">
+          <p class="eyebrow">Two languages, one study flow</p>
+          <h2>Study in English or <span style="white-space: nowrap">繁體中文</span>.</h2>
+          <p>Switch the app language in Settings. Printable papers can use either language independently — useful when a teacher and student prefer different languages.</p>
+          <div class="language-tags">
+            <span>English</span>
+            <span>繁體中文（香港）</span>
+            <span>Paper language selector</span>
+          </div>
+        </div>
+        <div class="language-phones reveal" aria-hidden="true">
+          <div class="phone"><img src="assets/home.webp" alt="" width="1320" height="2868" loading="lazy" /></div>
+          <div class="phone"><img src="assets/home-zh.webp" alt="" width="1320" height="2868" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Questions, answered</p>
+          <h2>Good to know before you start.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>Is Distinction affiliated with ABRSM or an exam board?</summary>
+            <p>No. Distinction is an independent study aid. All questions, answer options, explanations and generated papers are original and are not reproduced from any published paper. The app is not affiliated with, endorsed by or connected to any exam board.</p>
+          </details>
+          <details>
+            <summary>Do I need an account?</summary>
+            <p>Yes. Sign in with Apple creates your account and saves your coin balance, trial usage and purchases across devices. Practice progress and your revision queue remain on your device.</p>
+          </details>
+          <details>
+            <summary>Can I print a paper and share it?</summary>
+            <p>Yes. Paper mode generates a print-ready A4 PDF. You can include an optional answer key and choose English or Traditional Chinese for the PDF.</p>
+          </details>
+          <details>
+            <summary>What does the free trial include?</summary>
+            <p>Two single-section practice runs of up to 10 questions each, plus one full six-section paper with explanations. Revision is free forever.</p>
+          </details>
+          <details>
+            <summary>How do coins work?</summary>
+            <p>One question costs 1 coin. A paper costs 30 coins, or 40 with explanations. Coin packs are available in the app, and Member includes 30 coins each month plus 10% more coins on every pack.</p>
+          </details>
+          <details>
+            <summary>How do I delete my account?</summary>
+            <p>Go to Settings → Account → Delete account. This removes your profile, coin balance and trial history. Active App Store subscriptions are managed by Apple and are not cancelled automatically.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="support-section" id="support">
+      <div class="container">
+        <div class="support-card reveal">
+          <div>
+            <p class="eyebrow">Support &amp; feedback</p>
+            <h2>Something not sounding right?</h2>
+            <p>Questions about a theory answer, coins, a paper, or a bug? Email us and we’ll take a look.</p>
+          </div>
+          <a class="button primary" href="mailto:suenloksan@gmail.com">Email support</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Distinction. All rights reserved.</p>
-    <p style="margin-top: 0.5rem;">
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy Policy</a>
-    </p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Distinction. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="#support">Support</a>
+      </div>
+    </div>
+    <div class="container" style="margin-top: 1rem; max-width: 70ch;">
+      <p>Distinction is an independent study aid and is not affiliated with, endorsed by, or connected to any exam board. All questions and explanations are original and generated on device.</p>
+    </div>
   </footer>
 
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview">✕</button>
+    <img src="" alt="" />
+  </dialog>
+
+  <script src="assets/site.js?v=20261202"></script>
 </body>
 </html>
